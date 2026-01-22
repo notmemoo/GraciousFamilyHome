@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Contact Gracious Adult Family Home - Schedule a tour, ask questions, or learn about availability. Call (253) 503-6970.">
+    <title>Contact Us | Gracious Adult Family Home LLC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <header class="header">
+        <div class="header__inner">
+            <a href="index.html" class="header__logo"><svg class="header__logo-icon" viewBox="0 0 48 48">
+                    <path d="M24 4L4 20v24h16V32h8v12h16V20L24 4zm0 6.5L38 22v18h-8V28H18v12h-8V22L24 10.5z" />
+                    <circle cx="24" cy="22" r="4" />
+                </svg>
+                <div class="header__logo-text">Gracious<span>Adult Family Home</span></div>
+            </a>
+            <nav class="header__nav">
+                <ul class="header__nav-list">
+                    <li><a href="index.html" class="header__nav-link">Home</a></li>
+                    <li><a href="about.html" class="header__nav-link">About</a></li>
+                    <li><a href="services.html" class="header__nav-link">Services</a></li>
+                    <li><a href="activities.html" class="header__nav-link">Activities</a></li>
+                    <li><a href="gallery.html" class="header__nav-link">Gallery</a></li>
+                    <li><a href="contact.html" class="header__nav-link header__nav-link--active">Contact</a></li>
+                </ul>
+                <a href="tel:2535036970" class="header__phone"><svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+                    </svg>(253) 503-6970</a>
+                <button class="header__menu-toggle" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2">
+                        <path d="M3 12h18M3 6h18M3 18h18" />
+                    </svg></button>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-header__title">Contact Us</h1>
+                <p class="page-header__subtitle">We'd love to hear from you. Schedule a tour or ask us any questions.
+                </p>
+            </div>
+        </section>
+
+        <section class="section section--cream">
+            <div class="container">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-12); align-items: start;">
+
+                    <!-- Contact Form -->
+                    <div
+                        style="background: var(--color-white); padding: var(--space-10); border-radius: var(--radius-xl); box-shadow: var(--shadow-lg);">
+                        <h2 style="margin-bottom: var(--space-6);">Send Us a Message</h2>
+                        <form action="#" method="POST" id="contact-form">
+                            <div class="form-group">
+                                <label for="name" class="form-label form-label--required">Your Name</label>
+                                <input type="text" id="name" name="name" class="form-input" required
+                                    autocomplete="name">
+                            </div>
+                            <div class="form-group">
+                                <label for="email" class="form-label form-label--required">Email Address</label>
+                                <input type="email" id="email" name="email" class="form-input" required
+                                    autocomplete="email">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone" class="form-label">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" class="form-input" autocomplete="tel">
+                            </div>
+                            <div class="form-group">
+                                <label for="relationship" class="form-label">Your Relationship to Resident</label>
+                                <select id="relationship" name="relationship" class="form-select">
+                                    <option value="">Select one...</option>
+                                    <option value="child">Adult Child</option>
+                                    <option value="spouse">Spouse</option>
+                                    <option value="sibling">Sibling</option>
+                                    <option value="friend">Friend</option>
+                                    <option value="professional">Healthcare Professional</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message" class="form-label form-label--required">Message</label>
+                                <textarea id="message" name="message" class="form-textarea" required
+                                    placeholder="Tell us about your loved one's care needs or ask any questions..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn--primary" style="width: 100%;">
+                                Send Message
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Contact Info -->
+                    <div>
+                        <div
+                            style="background: var(--color-white); padding: var(--space-8); border-radius: var(--radius-xl); box-shadow: var(--shadow-md); margin-bottom: var(--space-6);">
+                            <h3 style="margin-bottom: var(--space-4);">Call Us Directly</h3>
+                            <a href="tel:2535036970"
+                                style="display: flex; align-items: center; gap: var(--space-3); font-size: var(--text-2xl); font-weight: 700; color: var(--color-primary-dark);">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+                                </svg>
+                                (253) 503-6970
+                            </a>
+                            <p style="color: var(--color-gray-500); margin-top: var(--space-2); margin-bottom: 0;">We're
+                                available to answer your questions anytime.</p>
+                        </div>
+
+                        <div
+                            style="background: var(--color-white); padding: var(--space-8); border-radius: var(--radius-xl); box-shadow: var(--shadow-md); margin-bottom: var(--space-6);">
+                            <h3 style="margin-bottom: var(--space-4);">Visit Us</h3>
+                            <address style="font-style: normal; color: var(--color-charcoal); line-height: 1.8;">
+                                <strong>Gracious Adult Family Home LLC</strong><br>
+                                6222 S Oakes St<br>
+                                Tacoma, WA 98409
+                            </address>
+                            <a href="https://maps.google.com/?q=6222+S+Oakes+St+Tacoma+WA+98409" target="_blank"
+                                rel="noopener" class="btn btn--outline" style="margin-top: var(--space-4);">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                                </svg>
+                                Get Directions
+                            </a>
+                        </div>
+
+                        <div
+                            style="background: var(--color-white); padding: var(--space-8); border-radius: var(--radius-xl); box-shadow: var(--shadow-md); margin-bottom: var(--space-6);">
+                            <h3 style="margin-bottom: var(--space-4);">Touring Hours</h3>
+                            <div
+                                style="display: flex; justify-content: space-between; padding: var(--space-3) 0; border-bottom: 1px solid var(--color-gray-200);">
+                                <span style="font-weight: 500;">Monday - Sunday</span>
+                                <span style="color: var(--color-primary-dark); font-weight: 600;">8:00 AM - 9:00
+                                    PM</span>
+                            </div>
+                            <p
+                                style="color: var(--color-gray-500); margin-top: var(--space-4); margin-bottom: 0; font-size: var(--text-sm);">
+                                Tours available 7 days a week. Please call ahead to schedule.</p>
+                        </div>
+
+                        <div
+                            style="background: var(--color-primary); padding: var(--space-8); border-radius: var(--radius-xl); color: var(--color-white);">
+                            <h3 style="color: var(--color-white); margin-bottom: var(--space-4);">Official Information
+                            </h3>
+                            <p style="margin-bottom: var(--space-4);">
+                                <strong>License Number:</strong> 754542
+                            </p>
+                            <div style="display: flex; gap: var(--space-3); flex-wrap: wrap;">
+                                <a href="https://fortress.wa.gov/dshs/adsaapps/lookup/AFHForms.aspx?lic=754542"
+                                    target="_blank" rel="noopener"
+                                    style="color: var(--color-white); text-decoration: underline;">View Inspections</a>
+                                <span>|</span>
+                                <a href="https://fortress.wa.gov/dshs/adsaapps/lookup/AFHServices.aspx?lic=754542"
+                                    target="_blank" rel="noopener"
+                                    style="color: var(--color-white); text-decoration: underline;">Services
+                                    Disclosure</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Map Section -->
+        <section class="section section--white">
+            <div class="container">
+                <div class="text-center mb-8">
+                    <h2>Our Location</h2>
+                    <p style="color: var(--color-gray-600);">Conveniently located in South Tacoma, near bus lines and
+                        major highways.</p>
+                </div>
+                <div style="border-radius: var(--radius-xl); overflow: hidden; box-shadow: var(--shadow-lg);">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2715.123!2d-122.472!3d47.2!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2s6222+S+Oakes+St%2C+Tacoma%2C+WA+98409!5e0!3m2!1sen!2sus!4v1"
+                        width="100%" height="400" style="border:0; display: block;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Map showing location of Gracious Adult Family Home"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__inner">
+                <div class="footer__brand">
+                    <div class="footer__logo"><svg viewBox="0 0 48 48">
+                            <path d="M24 4L4 20v24h16V32h8v12h16V20L24 4z" />
+                            <circle cx="24" cy="22" r="4" />
+                        </svg><span class="footer__logo-text">Gracious Adult Family Home</span></div>
+                    <p class="footer__tagline">Compassionate care in Tacoma, WA.</p>
+                </div>
+                <div>
+                    <h3 class="footer__heading">Quick Links</h3>
+                    <ul class="footer__links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer__heading">Contact</h3>
+                    <div class="footer__contact-item"><svg viewBox="0 0 24 24">
+                            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" />
+                        </svg><span>6222 S Oakes St, Tacoma, WA</span></div>
+                    <div class="footer__contact-item"><svg viewBox="0 0 24 24">
+                            <path
+                                d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+                        </svg><a href="tel:2535036970">(253) 503-6970</a></div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">© 2024 Gracious Adult Family Home LLC</p>
+                <p class="footer__license">License #754542</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Form handling
+        document.getElementById('contact-form')?.addEventListener('submit', function (e) {
+            e.preventDefault();
+            alert('Thank you for your message! We will get back to you within 24 hours.');
+            this.reset();
+        });
+
+        // Mobile menu
+        const m = document.querySelector('.header__menu-toggle'), n = document.querySelector('.mobile-nav');
+        m?.addEventListener('click', () => { n?.classList.toggle('mobile-nav--open') });
+    </script>
+
+    <style>
+        @media (max-width: 1024px) {
+            .section--cream>.container>div:first-child {
+                grid-template-columns: 1fr !important;
+            }
+        }
+    </style>
+</body>
+
+</html>
