@@ -7,6 +7,7 @@
     <meta name="description"
         content="Photo gallery of Gracious Adult Family Home - see our comfortable living spaces and home environment.">
     <title>Gallery | Gracious Adult Family Home LLC</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -19,12 +20,17 @@
     <a href="#main-content" class="skip-link">Skip to main content</a>
     <header class="header">
         <div class="header__inner">
-            <a href="index.html" class="header__logo"><svg class="header__logo-icon" viewBox="0 0 48 48">
-                    <path d="M24 4L4 20v24h16V32h8v12h16V20L24 4zm0 6.5L38 22v18h-8V28H18v12h-8V22L24 10.5z" />
-                    <circle cx="24" cy="22" r="4" />
+            <a href="index.html" class="header__logo">
+                <svg class="header__logo-icon" viewBox="0 0 48 48" aria-hidden="true">
+                    <path d="M24 4L4 20v24h16V32h8v12h16V20L24 4z" />
+                    <circle cx="24" cy="22" r="5" />
                 </svg>
-                <div class="header__logo-text">Gracious<span>Adult Family Home</span></div>
+                <div class="header__logo-text">
+                    Gracious
+                    <span>Adult Family Home LLC</span>
+                </div>
             </a>
+
             <nav class="header__nav">
                 <ul class="header__nav-list">
                     <li><a href="index.html" class="header__nav-link">Home</a></li>
@@ -34,17 +40,49 @@
                     <li><a href="gallery.html" class="header__nav-link header__nav-link--active">Gallery</a></li>
                     <li><a href="contact.html" class="header__nav-link">Contact</a></li>
                 </ul>
-                <a href="tel:2535036970" class="header__phone"><svg viewBox="0 0 24 24" fill="currentColor">
+
+                <a href="tel:2535036970" class="header__phone">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
                         <path
                             d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
-                    </svg>(253) 503-6970</a>
-                <button class="header__menu-toggle" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none"
-                        stroke="currentColor" stroke-width="2">
+                    </svg>
+                    <span>(253) 503-6970</span>
+                </a>
+
+                <button class="header__menu-toggle" aria-label="Open menu">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                         <path d="M3 12h18M3 6h18M3 18h18" />
-                    </svg></button>
+                    </svg>
+                </button>
             </nav>
         </div>
     </header>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav" id="mobile-nav">
+        <div class="mobile-nav__content">
+            <button class="mobile-nav__close" aria-label="Close menu">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </button>
+            <ul class="mobile-nav__list">
+                <li><a href="index.html" class="mobile-nav__link">Home</a></li>
+                <li><a href="about.html" class="mobile-nav__link">About</a></li>
+                <li><a href="services.html" class="mobile-nav__link">Services</a></li>
+                <li><a href="activities.html" class="mobile-nav__link">Activities</a></li>
+                <li><a href="gallery.html" class="mobile-nav__link">Gallery</a></li>
+                <li><a href="contact.html" class="mobile-nav__link">Contact</a></li>
+            </ul>
+            <a href="tel:2535036970" class="mobile-nav__phone">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+                </svg>
+                (253) 503-6970
+            </a>
+        </div>
+    </div>
 
     <main id="main-content">
         <section class="page-header">
@@ -93,13 +131,11 @@
                     </div>
                 </div>
 
-                <div class="text-center mt-12"
-                    style="padding: var(--space-8); background: var(--color-white); border-radius: var(--radius-xl);">
+                <div class="cta-box mt-12">
                     <h3>Want to See More?</h3>
-                    <p style="color: var(--color-gray-600); margin-bottom: var(--space-6);">The best way to experience
-                        our home is in person. Schedule a tour and see for yourself why families choose Gracious Adult
-                        Family Home.</p>
-                    <a href="contact.html" class="btn btn--primary">Schedule a Tour</a>
+                    <p>The best way to experience our home is in person. Schedule a tour and see for yourself why
+                        families choose Gracious Adult Family Home.</p>
+                    <a href="contact.html" class="btn btn--primary btn--lg">Schedule a Tour</a>
                 </div>
             </div>
         </section>
@@ -110,52 +146,37 @@
                     <h2>Home Features</h2>
                 </div>
                 <div class="services-grid">
-                    <div class="service-card">
-                        <div class="service-card__icon"><svg viewBox="0 0 24 24">
-                                <path d="M12 3L2 12h3v8h14v-8h3L12 3z" />
-                            </svg></div>
+                    <div class="service-card text-center">
+                        <img src="images/gal-private-rooms.png" alt="Private Rooms" class="service-card__badge">
                         <h3 class="service-card__title">Private Rooms</h3>
                         <p class="service-card__text">Comfortable private accommodations for each resident's privacy and
                             peace.</p>
                     </div>
-                    <div class="service-card">
-                        <div class="service-card__icon"><svg viewBox="0 0 24 24">
-                                <path
-                                    d="M5.6 10.25c0 1.38 1.12 2.5 2.5 2.5.53 0 1.01-.16 1.42-.44l-.02.19c0 1.38 1.12 2.5 2.5 2.5s2.5-1.12 2.5-2.5l-.02-.19c.4.28.89.44 1.42.44 1.38 0 2.5-1.12 2.5-2.5z" />
-                            </svg></div>
+                    <div class="service-card text-center">
+                        <img src="images/gal-garden.png" alt="Garden & Patio" class="service-card__badge">
                         <h3 class="service-card__title">Garden & Patio</h3>
                         <p class="service-card__text">Beautiful outdoor spaces for relaxation, gardening, and fresh air.
                         </p>
                     </div>
-                    <div class="service-card">
-                        <div class="service-card__icon"><svg viewBox="0 0 24 24">
-                                <path
-                                    d="M21 3H3c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2z" />
-                            </svg></div>
+                    <div class="service-card text-center">
+                        <img src="images/gal-entertainment.png" alt="Entertainment" class="service-card__badge">
                         <h3 class="service-card__title">Entertainment</h3>
                         <p class="service-card__text">Xfinity Cable with DVR, smart remotes, and high-speed WiFi
                             throughout.</p>
                     </div>
-                    <div class="service-card">
-                        <div class="service-card__icon"><svg viewBox="0 0 24 24">
-                                <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z" />
-                            </svg></div>
+                    <div class="service-card text-center">
+                        <img src="images/gal-security.png" alt="Security" class="service-card__badge">
                         <h3 class="service-card__title">Security</h3>
                         <p class="service-card__text">Secured and fenced for resident safety with emergency call
                             systems.</p>
                     </div>
-                    <div class="service-card">
-                        <div class="service-card__icon"><svg viewBox="0 0 24 24">
-                                <path
-                                    d="M20 6h-4V4c0-1.11-.89-2-2-2h-4c-1.11 0-2 .89-2 2v2H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2z" />
-                            </svg></div>
+                    <div class="service-card text-center">
+                        <img src="images/gal-accessibility.png" alt="Accessibility" class="service-card__badge">
                         <h3 class="service-card__title">Accessibility</h3>
                         <p class="service-card__text">Wheelchair and walker accessible throughout the entire home.</p>
                     </div>
-                    <div class="service-card">
-                        <div class="service-card__icon"><svg viewBox="0 0 24 24">
-                                <path d="M11 9c0 1.66-1.34 3-3 3s-3-1.34-3-3 1.34-3 3-3 3 1.34 3 3z" />
-                            </svg></div>
+                    <div class="service-card text-center">
+                        <img src="images/gal-aircon.png" alt="Air Conditioning" class="service-card__badge">
                         <h3 class="service-card__title">Air Conditioning</h3>
                         <p class="service-card__text">Climate control for year-round comfort in every room.</p>
                     </div>
@@ -172,43 +193,95 @@
         </section>
     </main>
 
+    <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <div class="footer__inner">
-                <div class="footer__brand">
-                    <div class="footer__logo"><svg viewBox="0 0 48 48">
+            <div class="footer__grid">
+                <!-- Brand Column -->
+                <div class="footer__col">
+                    <div class="footer__brand">
+                        <svg class="footer__logo-icon" viewBox="0 0 48 48" aria-hidden="true">
                             <path d="M24 4L4 20v24h16V32h8v12h16V20L24 4z" />
-                            <circle cx="24" cy="22" r="4" />
-                        </svg><span class="footer__logo-text">Gracious Adult Family Home</span></div>
-                    <p class="footer__tagline">Compassionate care in Tacoma, WA.</p>
+                            <circle cx="24" cy="22" r="5" />
+                        </svg>
+                        <div>
+                            <div class="footer__brand-name">Gracious Adult Family Home LLC</div>
+                            <div class="footer__brand-tagline">Compassionate care in Tacoma, WA</div>
+                        </div>
+                    </div>
                 </div>
-                <div>
-                    <h3 class="footer__heading">Quick Links</h3>
-                    <ul class="footer__links">
+
+                <!-- Quick Links -->
+                <div class="footer__col">
+                    <h4 class="footer__heading">Quick Links</h4>
+                    <ul class="footer__nav">
                         <li><a href="index.html">Home</a></li>
                         <li><a href="about.html">About</a></li>
                         <li><a href="services.html">Services</a></li>
                         <li><a href="contact.html">Contact</a></li>
                     </ul>
                 </div>
-                <div>
-                    <h3 class="footer__heading">Contact</h3>
-                    <div class="footer__contact-item"><svg viewBox="0 0 24 24">
-                            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" />
-                        </svg><span>6222 S Oakes St, Tacoma, WA</span></div>
-                    <div class="footer__contact-item"><svg viewBox="0 0 24 24">
-                            <path
-                                d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
-                        </svg><a href="tel:2535036970">(253) 503-6970</a></div>
+
+                <!-- Contact Info -->
+                <div class="footer__col">
+                    <h4 class="footer__heading">Contact</h4>
+                    <div class="footer__contact-info">
+                        <p><strong>6222 S Oakes St</strong><br>Tacoma, WA 98409</p>
+                        <p><a href="tel:2535036970">(253) 503-6970</a></p>
+                        <p>License #754542</p>
+                    </div>
+                    <div class="footer__social">
+                        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24">
+                                <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+                            </svg></a>
+                        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24">
+                                <rect x="2" y="2" width="20" height="20" rx="5" />
+                                <circle cx="12" cy="12" r="4" />
+                            </svg></a>
+                    </div>
+                </div>
+
+                <!-- Google Map -->
+                <div class="footer__col footer__col--map">
+                    <h4 class="footer__heading">Find Us</h4>
+                    <div class="footer__map">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2711.5!2d-122.4547!3d47.2094!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5490558cd5a9ce2d%3A0x9e0d8d6e6c8a9b0a!2s6222%20S%20Oakes%20St%2C%20Tacoma%2C%20WA%2098409!5e0!3m2!1sen!2sus!4v1700000000000"
+                            width="100%" height="120" style="border:0; border-radius: 8px;" allowfullscreen=""
+                            loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
                 </div>
             </div>
+
             <div class="footer__bottom">
-                <p class="footer__copyright">© 2024 Gracious Adult Family Home LLC</p>
-                <p class="footer__license">License #754542</p>
+                <p>© 2026 Gracious Adult Family Home LLC. All rights reserved.</p>
+                <div class="footer__legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Use</a>
+                </div>
             </div>
         </div>
     </footer>
-    <script>const m = document.querySelector('.header__menu-toggle'), n = document.querySelector('.mobile-nav'); m?.addEventListener('click', () => { n?.classList.toggle('mobile-nav--open') });</script>
+    <script>
+        const menuToggle = document.querySelector('.header__menu-toggle');
+        const mobileNav = document.querySelector('.mobile-nav');
+        const mobileClose = document.querySelector('.mobile-nav__close');
+
+        menuToggle?.addEventListener('click', () => {
+            mobileNav.classList.add('mobile-nav--open');
+        });
+
+        mobileClose?.addEventListener('click', () => {
+            mobileNav.classList.remove('mobile-nav--open');
+        });
+
+        mobileNav?.addEventListener('click', (e) => {
+            if (e.target === mobileNav) {
+                mobileNav.classList.remove('mobile-nav--open');
+            }
+        });
+    </script>
 </body>
 
 </html>

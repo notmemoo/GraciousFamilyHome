@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 80">
+  <defs>
+    <!-- Silver shimmer gradient -->
+    <linearGradient id="silverShimmer" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E8E8E8"/>
+      <stop offset="50%" style="stop-color:#FFFFFF"/>
+      <stop offset="100%" style="stop-color:#C0C0C0"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- House with caring person icon -->
+  <g transform="translate(5, 8)">
+    <!-- House outline -->
+    <path d="M32 8L8 28v32h16V44h16v16h16V28L32 8z" fill="#7B1E3C"/>
+    <!-- House inner -->
+    <path d="M32 14L14 30v24h12V40h12v14h12V30L32 14z" fill="#FAFAFA"/>
+    <!-- Caring person silhouette -->
+    <circle cx="32" cy="28" r="6" fill="#7B1E3C"/>
+    <path d="M24 42c0-6 4-10 8-10s8 4 8 10" fill="none" stroke="#7B1E3C" stroke-width="3" stroke-linecap="round"/>
+    <!-- Heart accent -->
+    <path d="M32 36l-1.5-1.4C27 31.5 25 29.8 25 27.7c0-1.7 1.3-3 3-3 .9 0 1.8.4 2.5 1 .6-.6 1.5-1 2.5-1 1.7 0 3 1.3 3 3 0 2.1-2 3.8-5.5 6.9L32 36z" fill="#1E3A5F" transform="translate(0, -2) scale(0.8)"/>
+  </g>
+  
+  <!-- Text: Gracious -->
+  <text x="75" y="35" font-family="Georgia, 'Playfair Display', serif" font-size="26" font-weight="700" fill="#7B1E3C">Gracious</text>
+  
+  <!-- Text: Adult Family Home -->
+  <text x="75" y="55" font-family="Georgia, 'Playfair Display', serif" font-size="16" font-weight="600" fill="#1E3A5F">Adult Family Home</text>
+  
+  <!-- Tagline -->
+  <text x="75" y="72" font-family="Arial, 'Inter', sans-serif" font-size="9" font-weight="400" fill="#666666" letter-spacing="0.5">Personalized Care Offered With Love</text>
+  
+  <!-- Decorative accent line -->
+  <line x1="75" y1="60" x2="230" y2="60" stroke="url(#silverShimmer)" stroke-width="1" opacity="0.6"/>
+</svg>
